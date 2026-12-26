@@ -21,6 +21,7 @@ lab, see <a href="https://scholar.google.com/citations?user=1ZcwKZEAAAAJ">Google
   {% if post.authors %}<span style="opacity:0.85; font-size:0.92rem;">{{ post.authors }}</span><br/>{% endif %}
   <span style="opacity:0.7; font-size:0.92rem;">{{ post.venue }}{% if post.date %}, {{ post.date | date: "%Y" }}{% endif %}.</span>
   {% if post.paperurl %} <a href="{{ post.paperurl }}" style="font-size:0.9rem;">[{% if post.paperurl contains 'arxiv' %}arXiv{% else %}link{% endif %}]</a>{% endif %}
+  <a href="{{ post.url | relative_url }}" style="font-size:0.9rem;">[summary]</a>
 </div>
 {% endfor %}
 
